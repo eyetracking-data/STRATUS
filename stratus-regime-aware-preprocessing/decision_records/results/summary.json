@@ -1,0 +1,54 @@
+{
+ "ETDD70__1003__seg0": {
+  "samples": 2002,
+  "fs": 250.00000000002754,
+  "intervals_H": 107,
+  "intervals_P": 173,
+  "intervals_ref": 223,
+  "Q_H": 0.9923319118177613,
+  "Q_P": 0.9840965586087842,
+  "MAE_H": 1.2742776839478989,
+  "MAE_P": 1.4471102079844766,
+  "state_acc_H": 0.949050949050949,
+  "state_acc_P": 0.955044955044955,
+  "samples_by_action": {
+   "preserve": 1432,
+   "keep missing": 272,
+   "rolling median": 213,
+   "interpolate": 85
+  },
+  "changed_by_action": {
+   "interpolate": 85,
+   "keep missing": 0,
+   "preserve": 0,
+   "rolling median": 209
+  },
+  "missing_out": 272
+ },
+ "Autism__37__seg18": {
+  "samples": 404,
+  "fs": 50.30940282729366,
+  "intervals_H": 46,
+  "intervals_P": 80,
+  "intervals_ref": 60,
+  "Q_H": 0.9483392701907715,
+  "Q_P": 0.9057481479334475,
+  "MAE_H": 7.231042258772485,
+  "MAE_P": 8.898191696685243,
+  "state_acc_H": 0.9405940594059405,
+  "state_acc_P": 0.8564356435643564,
+  "samples_by_action": {
+   "preserve": 280,
+   "keep missing": 54,
+   "rolling median": 53,
+   "interpolate": 17
+  },
+  "changed_by_action": {
+   "interpolate": 17,
+   "keep missing": 0,
+   "preserve": 0,
+   "rolling median": 50
+  },
+  "missing_out": 54
+ }
+}
