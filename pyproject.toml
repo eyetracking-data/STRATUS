@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stratus"
+version = "1.2.0"
+description = "STRATUS: auditable decision chains for time-series preprocessing (eye-tracking case study)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Jennifer Landes", email = "jennifer.landes@informatik.uni-regensburg.de" },
+    { name = "Meike Klettke", email = "meike.klettke@informatik.uni-regensburg.de" },
+]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<4",
+    "scipy>=1.13,<2",
+    "scikit-learn>=1.5,<2",
+    "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+notebook = [
+    "jupyter>=1.1,<2",
+    "nbformat>=5.10,<6",
+    "nbconvert>=7.16,<8",
+]
+dev = [
+    "pytest>=8,<9",
+    "ruff>=0.9,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
