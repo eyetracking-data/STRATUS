@@ -1,7 +1,7 @@
 # Decision records (DE4DS 2027, Section 7.5)
 
 Scripts behind the decision-record analysis and the reproduction check reported in the
-DE4DS 2027 paper. Run them from the project directory `stratus-regime-aware-preprocessing/`.
+DE4DS 2027 paper. Run them from the repository root.
 `REPO` is that directory, `REF` the local `clean_reference_segments.csv`.
 
 | Script | Purpose |

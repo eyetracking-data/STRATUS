@@ -24,7 +24,7 @@ Raw data are not included in this folder.
 
 ## Run
 
-From `stratus-regime-aware-preprocessing/`:
+From the repository root:
 
 ```bash
 python pointwise-baseline/run_pointwise_ablation.py

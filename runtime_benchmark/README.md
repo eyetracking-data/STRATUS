@@ -1,10 +1,10 @@
-# STRATUS runtime benchmark (ICPE 2027)
+# STRATUS runtime benchmark (processing cost, paper Section 6.4)
 
 This **additive** artifact contains the measured end-to-end processing-time contrast between **Hybrid-P** (matched pointwise control) and **STRATUS-H** (the same model with temporal Viterbi coupling). The benchmark reuses the unchanged `scripts/run_hybrid_experiment.py` in the parent STRATUS project and does not refit the quality comparisons.
 
 ## Folder location
 
-`eyetracking-data/STRATUS/stratus-regime-aware-preprocessing/runtime_benchmark/`
+`runtime_benchmark/` in the repository root.
 
 All the files in this folder are new additions, not replacements for the original STRATUS repository or its paper.
 
@@ -31,7 +31,7 @@ For eight-second windows the **median paired differences** (STRATUS-H minus Hybr
 
 ## Recompute the published statistics, without private data
 
-From the project directory `stratus-regime-aware-preprocessing`:
+From the repository root:
 
 ```bash
 python runtime_benchmark/verify_runtime_results.py
